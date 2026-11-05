@@ -1,2 +1,48 @@
 # projet_carto_SIGDAT
-Regard sur l'adaptation de la ville de Rennes au changment climatique.
+
+Projet cartographique réalisé dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
+Celui-ci s'articule de la sorte : 
+- présentation, localisation de la ville de rennes
+- densité de population dans les IRIS composants la ville de rennes
+- pourcentage de parcs dans chaque IRIS de la ville
+- évolution diachronique des paysages dans le quartier de Beauregard
+- Webmapping
+
+## Outils
+- QGIS
+- Services en lignes WMS, WFS, WMTS
+- Fond de carte : OpenStreetMap
+ 
+## Avancement
+- Étape 1 : Mise en place du projet
+	- Création du projet et de son arborescence (data (, sources, rendus, qgis)
+		/data
+			/densité
+			/évolution diachronique
+			/localisation
+			/parcs
+			/wabmapping
+			données.xlsx
+		.rendus
+		.QGIS
+			rennes.qgz
+		.sources
+			sources.md
+	
+- Étape 2 : Localisation de Rennes : de la France à la Bretagne
+	- Mise en place d'un fond de carte OSM
+	- Récupération de la couche du découpage des communes de France
+	- filtrage sur la commune de rennes
+	- Création d'une première mise en page dans QGIS 
+		- Localisation de la ville de Rennes à trois échelles
+			- 1) localisation de Rennes à l'échelle régionale/départementale à gauche avec un médaillon représentant 2) la zone sur la france métropolitaine
+			- 3) Limites communales de Rennes
+	- Fond de carte OSM niveau 3 représentant les zones rurales / agricoles / hydrologiques / artificialisés
+	Analyse : Selon les échalles, est mis en évidence le réseau routier (france métropolitaine), un territoire principalement rural (région) et une zone très urbanisée (échelle communale)
+	- À venir : création de la légende sur Inkscape
+	- Sortir en pdf
+	
+- À venir : densité et parcs par IRIS. !!! Il faudra les contours des IRIS en vectoriel !
+			
+				
+				
