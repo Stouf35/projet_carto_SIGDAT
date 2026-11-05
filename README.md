@@ -10,7 +10,7 @@ Celui-ci s'articule de la sorte :
 
 ## Outils
 - QGIS
-- Services en lignes WMS, WFS, WMTS
+- Services en lignes WMS, WFS, WMTS, tuiles XYZ
 - Fond de carte : OpenStreetMap
  
 ## Avancement
@@ -34,7 +34,7 @@ Celui-ci s'articule de la sorte :
 	- Récupération de la couche du découpage des communes de France
 	- filtrage sur la commune de rennes
 	- Création d'une première mise en page dans QGIS 
-		- Localisation de la ville de Rennes à trois échelles
+		- Localisation de la ville de Rennes à trois échelles :
 			- 1) localisation de Rennes à l'échelle régionale/départementale à gauche avec un médaillon représentant 2) la zone sur la france métropolitaine
 			- 3) Limites communales de Rennes
 	- Fond de carte OSM niveau 3 représentant les zones rurales / agricoles / hydrologiques / artificialisés
@@ -42,7 +42,12 @@ Celui-ci s'articule de la sorte :
 	- À venir : création de la légende sur Inkscape
 	- Sortir en pdf
 	
-- À venir : densité et parcs par IRIS. !!! Il faudra les contours des IRIS en vectoriel !
+- Étape 3 : Récupération des données sur les IRIS : contours et population
+	- Données de recensement 2023 téléchargées sur le site de l'INSÉE
+	- Contours des IRIS récupérés sur cartes.gouv
+	- Incorporation des deux données dans QGIS
+	- Vérifications que les code_géographiques (INSÉE) correspondent aux code_iris (contours)
+	- Éxécution de la jointure dans QGIS
 			
 				
 				
