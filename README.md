@@ -48,6 +48,11 @@ Celui-ci s'articule de la sorte :
 	- Incorporation des deux données dans QGIS
 	- Vérifications que les code_géographiques (INSÉE) correspondent aux code_iris (contours)
 	- Éxécution de la jointure dans QGIS
-			
+	- Création d'un champ superficie en attribuant pour valeurs : $area / 1000000 (aire en km²)
+	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, pouvoir récupérer la population pour chaque IRIS et calculer la densité = population / superficie
+	- Stilisation de la couche des IRIS en fonction de la densité : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
+	
+*Prochaine étape, récupérer / construire la couche des parcs de la ville de Rennes et bosser sur celle-ci*
+*Note : le fond osm niveau 3 ne s'associe pas bien avec cette carte coroplèthe / afficher les noms des communes voisines ?*			
 				
 				
