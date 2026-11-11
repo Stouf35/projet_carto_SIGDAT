@@ -1,0 +1,32 @@
+Cartes du projet
+
+01_Localisation de Rennes : de la France à la Bretagne
+Titre : 
+
+
+02_Répartition de la population à Rennes
+Titre : Police : MS Reference Sans Serif
+		Style : Normal
+		Taille : 20.0000 points
+		Couleur : #1f78b4
+		Cadre : 0.3mm ; #33a02c
+		
+Titre carte : Police : MS Reference Sans Serif
+			   Style : Normal
+			   Taille : 14.0000 Points
+			   Couleur : #000000
+				
+			  Cadre : épaisseur :0.3
+					  couleur : #1f78b4
+					
+			  largeur : 86.345
+			  hauteur : 7.717
+			  arrière plan : #ffd465
+	
+Légende : Titre : texte
+		  Symbole : largeur : 7
+					hauteur : 10
+
+Contenu : texte : MS Shell Dlg 2
+		  taille : 10.0000 Points
+		  couleur : #000000

@@ -1,4 +1,5 @@
 # projet_carto_SIGDAT
+*En constructione*
 
 Projet cartographique réalisé dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
 Celui-ci s'articule de la sorte : 
@@ -14,20 +15,30 @@ Celui-ci s'articule de la sorte :
 - Fond de carte : OpenStreetMap
  
 ## Avancement
-- Étape 1 : Mise en place du projet
-	- Création du projet et de son arborescence (data (, sources, rendus, qgis)
-		/data
-			/densité
-			/évolution diachronique
-			/localisation
-			/parcs
-			/wabmapping
-			données.xlsx
-		.rendus
-		.QGIS
-			rennes.qgz
-		.sources
-			sources.md
+- Étape 1 : Mise en place et architecture du projet
+	/data
+		/densité
+			IRIS.xlsx
+			IRIS_Rennes_population.gpkg
+		/évolution diachronique
+		/localisation
+			communes_FR.gpkg
+			département_FR.gpkg
+			region_FR.gpkg
+		/parcs
+			Rennes_Parcs.gpkg
+		/wabmapping
+		données.xlsx
+	/rendus
+		/pdf
+			Densité par IRIS.pdf
+		01_Localisation.qpt
+		02_densité.qpt
+		Charte graphique.txt
+	/QGIS
+		rennes.qgz
+	/sources
+		sources.md
 	
 - Étape 2 : Localisation de Rennes : de la France à la Bretagne
 	- Mise en place d'un fond de carte OSM
@@ -43,11 +54,11 @@ Celui-ci s'articule de la sorte :
 	- Sortir en pdf
 	
 - Étape 3 : Récupération des données sur les IRIS : contours et population
-	- Données de recensement 2023 téléchargées sur le site de l'INSÉE
+	- Données de population des IRIS en 2023 téléchargées sur le site de l'INSÉE
 	- Contours des IRIS récupérés sur cartes.gouv
 	- Incorporation des deux données dans QGIS
 	- Vérifications que les code_géographiques (INSÉE) correspondent aux code_iris (contours)
-	- Éxécution de la jointure dans QGIS
+	- Éxécution de la jointure dans QGIS selon ces champs
 	- Création d'un champ superficie en attribuant pour valeurs : $area / 1000000 (aire en km²)
 	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, pouvoir récupérer la population pour chaque IRIS et calculer la densité = population / superficie
 	- Stilisation de la couche des IRIS en fonction de la densité : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
