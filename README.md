@@ -51,7 +51,7 @@ Celui-ci s'articule de la sorte :
 	- Fond de carte OSM niveau 3 représentant les zones rurales / agricoles / hydrologiques / artificialisés
 	Analyse : Selon les échalles, est mis en évidence le réseau routier (france métropolitaine), un territoire principalement rural (région) et une zone très urbanisée (échelle communale)
 	- À venir : création de la légende sur Inkscape
-	- Sortir en pdf
+	![Localisation de Rennes](rendus/Localisation de Rennes - de la France à la Bretagne.png)
 	
 - Étape 3 : Récupération des données sur les IRIS : contours et population
 	- Données de population des IRIS en 2023 téléchargées sur le site de l'INSÉE
@@ -62,6 +62,7 @@ Celui-ci s'articule de la sorte :
 	- Création d'un champ superficie en attribuant pour valeurs : $area / 1000000 (aire en km²)
 	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, pouvoir récupérer la population pour chaque IRIS et calculer la densité = population / superficie
 	- Stilisation de la couche des IRIS en fonction de la densité : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
+	![Densités des IRIS à Rennes](rendus/Densité par IRIS 01.png)
 	
 *Prochaine étape, récupérer / construire la couche des parcs de la ville de Rennes et bosser sur celle-ci*
 *Note : le fond osm niveau 3 ne s'associe pas bien avec cette carte coroplèthe / afficher les noms des communes voisines ?*			
