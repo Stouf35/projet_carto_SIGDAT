@@ -1,7 +1,7 @@
 # projet_carto_SIGDAT
 *En construction*
 
-Projet cartographique réalisé dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
+Projet cartographique en cours dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
 Celui-ci s'articule de la sorte : 
 - présentation, localisation de la ville de rennes
 - densité de population dans les IRIS composants la ville de rennes
