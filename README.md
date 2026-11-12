@@ -12,7 +12,7 @@ Celui-ci s'articule de la sorte :
 ## Outils
 - QGIS
 - Services en lignes WMS, WFS, WMTS, tuiles XYZ
-- Fond de carte : OpenStreetMap
+- Fond de carte : OpenStreetMap, positron
  
 ## Avancement
 - Étape 1 : Mise en place et architecture du projet
