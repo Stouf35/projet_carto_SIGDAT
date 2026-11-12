@@ -1,5 +1,5 @@
 # projet_carto_SIGDAT
-*En constructione*
+*En construction*
 
 Projet cartographique réalisé dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
 Celui-ci s'articule de la sorte : 
