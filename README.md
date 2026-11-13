@@ -50,7 +50,6 @@ Celui-ci s'articule de la sorte :
 			- 3) Limites communales de Rennes
 	- Fond de carte OSM niveau 3 représentant les zones rurales / agricoles / hydrologiques / artificialisés
 	Analyse : Selon les échalles, est mis en évidence le réseau routier (france métropolitaine), un territoire principalement rural (région) et une zone très urbanisée (échelle communale)
-	- À venir : création de la légende sur Inkscape
 	-![Localisation de Rennes](rendus/Localisation_de_Rennes_-_de_la_France_à_la_Bretagne.png)
 	
 - Étape 3 : Récupération des données sur les IRIS : contours et population
