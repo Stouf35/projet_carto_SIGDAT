@@ -63,6 +63,17 @@ Celui-ci s'articule de la sorte :
 	- Stilisation de la couche des IRIS en fonction de la densité : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
 	-![Densités des IRIS à Rennes](rendus/Densité_par_IRIS_01.png)
 	
+ - Étape 4 : 
+	- Récupération de les couches des IRIS à grande échelle
+	- Filtrage de ceux se situant sur le territoire rennais (code INSÉE = 35238)
+	- Téléchargement via OSM des parcs de la ville de Rennes : leisure = park
+	- Création de l'intersection de ces deux couches : la couche des parcs découpée par les IRIS
+	- Utilisation de l'outil "statistiques par catégories" pour calculer le nombre de surfaces de parc par IRIS et la surface totales de celles-ci
+	- Jointure de la couche des IRIS avec ces statistiques selon les code des IRIS. Seule la somme des surfaces est ajoutée à la couche
+	- Création d'un champ de densité = surfaceDesParcs / surfaceDeLIris * 100 pour l'avoir en pourcentage
+	
+	
+	
 *Prochaine étape, récupérer / construire la couche des parcs de la ville de Rennes et bosser sur celle-ci*
 *Note : le fond osm niveau 3 ne s'associe pas bien avec cette carte coroplèthe / afficher les noms des communes voisines ?*			
 				
