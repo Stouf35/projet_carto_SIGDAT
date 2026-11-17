@@ -50,7 +50,7 @@ Celui-ci s'articule de la sorte :
 			- 3) Limites communales de Rennes
 	- Fond de carte OSM niveau 3 représentant les zones rurales / agricoles / hydrologiques / artificialisés
 	Analyse : Selon les échalles, est mis en évidence le réseau routier (france métropolitaine), un territoire principalement rural (région) et une zone très urbanisée (échelle communale)
-	-![Localisation de Rennes](rendus/Localisation de Rennes - de la France à la Bretagne.png)
+	-![Localisation de Rennes](rendus/Localisation_de_Rennes_-_de_la_France_à_la_Bretagne.png)
 	
 - Étape 3 : Récupération des données sur les IRIS : contours à grande échelle et population
 	- Données de population des IRIS en 2023 téléchargées sur le site de l'INSÉE
@@ -62,7 +62,7 @@ Celui-ci s'articule de la sorte :
 	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, et pouvoir récupérer la population pour chaque IRIS puis calculer la densité = population / superficie
 	- Affichage de cette statistique via une carte coroplèthe
 	- Stilisation de cette affichage : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
-	-![Densité de population par IRIS](rendus/Densité de population par IRIS.png)
+	-![Densité de population par IRIS](rendus/Densité_de_population_par_IRIS.png)
 	
  - Étape 4 : 
 	- Récupération de la couches des IRIS à grande échelle
@@ -73,7 +73,7 @@ Celui-ci s'articule de la sorte :
 	- Jointure du champ sum calculé à la couche des IRIS
 	- Création d'un champ de densité des surfaces de parc par IRIS (en pourcentage) = 100 * surfaceDesParcs / surfaceDeLIris
 	- Mise en page de ce rendu dans une mise en page
-	-![Densité de parcs par IRIS](rendus/Densité de parcs par IRIS.png)
+	-![Densité de parcs par IRIS](rendus/Densité_de_population_par_IRIS_parcs_par_IRIS.png)
 	
 	
 	
