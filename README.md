@@ -73,11 +73,6 @@ Celui-ci s'articule de la sorte :
 	- Jointure du champ sum calculé à la couche des IRIS
 	- Création d'un champ de densité des surfaces de parc par IRIS (en pourcentage) = 100 * surfaceDesParcs / surfaceDeLIris
 	- Mise en page de ce rendu dans une mise en page
-	-![Densité de parcs par IRIS](rendus/Densité_de_parc_parcs_IRIS.png)
-	
-	
-	
-*Prochaine étape, récupérer / construire la couche des parcs de la ville de Rennes et bosser sur celle-ci*
-*Note : le fond osm niveau 3 ne s'associe pas bien avec cette carte coroplèthe / afficher les noms des communes voisines ?*			
+	-![Densité de parcs par IRIS](rendus/Densité_de_parc_parcs_IRIS.png)		
 				
 				
