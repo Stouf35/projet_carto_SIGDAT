@@ -6,7 +6,7 @@ Celui-ci s'articule de la sorte :
 - présentation, localisation de la ville de rennes
 - densité de population dans les IRIS composants la ville de rennes
 - pourcentage de parcs dans chaque IRIS de la ville
-- évolution diachronique des paysages dans un quartier rennais
+- évolution diachronique des paysages dans un quartier rennais (prairies St Martin / Champeaux / Beauregard)
 - Webmapping
 
 ## Outils
