@@ -1,17 +1,17 @@
 # projet_carto_SIGDAT
-*En construction*
+*En cours*
 
-Projet cartographique en cours dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
+Projet cartographique dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
 Celui-ci s'articule de la sorte : 
 - présentation, localisation de la ville de rennes
 - densité de population dans les IRIS composants la ville de rennes
 - pourcentage de parcs dans chaque IRIS de la ville
-- évolution diachronique des paysages dans le quartier de Beauregard
+- évolution diachronique des paysages dans un quartier rennais
 - Webmapping
 
 ## Outils
 - QGIS
-- Services en lignes WMS, WFS, WMTS, tuiles XYZ
+- Services en lignes flux WMS, WFS, WMTS ou tuiles XYZ, remonter le temps, données libres, OSM
 - Fond de carte : OpenStreetMap, positron
  
 ## Avancement
@@ -21,20 +21,22 @@ Celui-ci s'articule de la sorte :
 			IRIS.xlsx
 			IRIS_Rennes_population.gpkg
 		/évolution diachronique
+  			/images
 		/localisation
 			communes_FR.gpkg
 			département_FR.gpkg
 			region_FR.gpkg
 		/parcs
 			Rennes_Parcs.gpkg
-		/wabmapping
+		/webmapping
 		données.xlsx
 	/rendus
 		/pdf
 			Densité par IRIS.pdf
-		01_Localisation.qpt
-		02_densité.qpt
-		Charte graphique.txt
+			01_Localisation.qpt
+			02_densité.qpt
+  			03_parcs.qpt
+			Charte graphique.txt
 	/QGIS
 		rennes.qgz
 	/sources
