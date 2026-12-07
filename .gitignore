@@ -219,4 +219,6 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
-data/localisation/*.gpkg
+data/localisation/*.gpkg"data/" 
+"data/‚volution diachronique/Images/" 
+"data/‚volution diachronique/Images/" 
