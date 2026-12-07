@@ -77,4 +77,12 @@ Celui-ci s'articule de la sorte :
 	- Mise en page de ce rendu dans une mise en page
 	-![Densité de parcs par IRIS](rendus/Densité_de_parc_parcs_IRIS.png)		
 				
-				
+ - Étape 5 :
+	- Récupération de plusieurs photos historiques de trois zones à Rennes : Les prairies Saint-Martin, Atalante champeaux et Beauregard
+	- Ma préférence va sur Beauregard avec la renaturation de ces prairies mais aussi de l'artificialisation des sols.
+	- Les photos de 1982 sont nettes et définies, mais il faut en assembler 3 pour obtenir une zone assez grande, et je jette l'éponge malgré bon nombre de points de contrôle pour le géoréférencement, le rendu ne me convient pas.
+	- Je ne choisi pas Beauregard non plus, une zone de traveaux me dérange et j'opte donc pour la zone atalante champeaux, photos de 1986.
+	- Numérisation des surfaces de la zone (polygones) puis des routes (polylignes) (vérification et correction des géométries avec les outils (et aussi à la main)
+	- téléchargement des styles de l'OCS GE pour les appliquer aux zones numérisées
+	- Numérisation de l'orthophoto de 2021 de la même zone
+	
