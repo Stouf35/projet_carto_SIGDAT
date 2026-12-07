@@ -222,3 +222,5 @@ __marimo__/
 data/
 *.gpkg-shm
 *.gpkg-wal
+
+data/orthophotos/
