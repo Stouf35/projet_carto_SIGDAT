@@ -95,8 +95,8 @@ Celui-ci s'articule de la sorte :
 
 <p align="center">
   <img src="./rendus/MOS_Photographies.png" width="240" alt="Photographies">
-  <img src="./rendus/MOS_NumérisationLinéaires.png" width="240" alt="Linéaires">
-  <img src="./rendus/MOS_NumérisationSurfaces.png" width="240" alt="Occupation des sols">
+  <img src="./rendus/MOS_NumerisationLineaires.png" width="240" alt="Linéaires">
+  <img src="./rendus/MOS_NumerisationSurfaces.png" width="240" alt="Occupation des sols">
 </p>
 
 - Étape 6 : Webmapping
