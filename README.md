@@ -89,11 +89,14 @@ Celui-ci s'articule de la sorte :
 	- Stylisation avec les styles de l'OCS GE.
 	- Ajouts et calculs des champs de surface pour les zones et de longueur pour les linéaires
 	- Mises en page des rendus (photos / linéaires / occupations des sols)
-	### Évolution paysagère sur la zone Atalante Champeaux (1987-2021)
-		<p align="center">
-		  <img src="rendus/MOS_Photos_aériennes.png" width="30%" alt="Photographies">
-		  <img src="rendus/MOS_NumérisationLinéaires.png" width="30%" alt="Linéaires">
-		  <img src="rendus/MOS_NumérisationSurfaces.png" width="30%" alt="Occupation des sols">
-		</p>
+	- Mises en page des rendus (photos / linéaires / occupations des sols).
+
+### Évolution paysagère sur la zone Atalante Champeaux (1987-2021)
+
+| Photographies | Linéaires | Occupation des sols |
+|---|---|---|
+| ![Photographies](./rendus/MOS_Photos_aériennes.png) | ![Linéaires](./rendus/MOS_NumérisationLinéaires.png) | ![Occupation des sols](./rendus/MOS_NumérisationSurfaces.png) |
+
+- Étape 6 : Webmapping
 	
 - Étape 6 : Webmapping
