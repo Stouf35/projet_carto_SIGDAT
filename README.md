@@ -94,7 +94,7 @@ Celui-ci s'articule de la sorte :
 	### Évolution paysagère sur la zone Atalante Champeaux (1987-2021)
 
 <p align="center">
-  <img src="./rendus/MOS_Photos_aeriennes.png" width="240" alt="Photographies">
+  <img src="./rendus/MOS_Photographies.png" width="240" alt="Photographies">
   <img src="./rendus/MOS_NumérisationLinéaires.png" width="240" alt="Linéaires">
   <img src="./rendus/MOS_NumérisationSurfaces.png" width="240" alt="Occupation des sols">
 </p>
