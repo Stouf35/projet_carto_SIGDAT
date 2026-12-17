@@ -66,7 +66,7 @@ Celui-ci s'articule de la sorte :
 	- Stilisation de cette affichage : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
 	-![Densité de population par IRIS](rendus/Densité_de_population_par_IRIS.png)
 	
- - Étape 4 : 
+- Étape 4 : 
 	- Récupération de la couches des IRIS à grande échelle
 	- Filtrage de ceux se situant sur le territoire rennais (code INSÉE = 35238)
 	- Téléchargement via OSM des parcs de la ville de Rennes : leisure = park
@@ -77,14 +77,23 @@ Celui-ci s'articule de la sorte :
 	- Mise en page de ce rendu dans une mise en page
 	-![Densité de parcs par IRIS](rendus/Densité_de_parc_parcs_IRIS.png)		
 				
- - Étape 5 :
+- Étape 5 :
 	- Récupération de plusieurs photos historiques de trois zones à Rennes : Les prairies Saint-Martin, Atalante champeaux et Beauregard
 	- Ma préférence va sur les prairies Saint Martin avec la renaturation de ces prairies mais aussi de l'artificialisation des sols.
-	- Les photos de 1982 sont nettes et définies, mais il faut en assembler 3 pour obtenir une zone assez grande, et je jette l'éponge malgré bon nombre de points de contrôle pour le géoréférencement : le rendu ne me convient pas.
-	- Je ne choisi pas Beauregard non plus, une zone de traveaux me dérange et j'opte donc pour la zone atalante champeaux, photos de 1986.
-	- Numérisation des surfaces de la zone (polygones) puis des routes (polylignes) en leur attribuant les styles de l'OCS GE. 
-	- Vérification et correction des géométries avec les outils. Fusion des géométries.
-	- téléchargement des styles de l'OCS GE pour les appliquer aux zones numérisées
-	- Numérisation de l'orthophoto de 2021 avec la même zone (plus long)
-	- Travail chronophage, mais travail de numérisation terminé pour 2021 (vérification, correction et regrouppement des géométries par les classes attribuées)
+	- Les photos de 1982 sont nettes et définies, mais il faut en assembler 3 pour obtenir une zone assez grande. Les assemblages ne me conviennent pas et je jette l'éponge malgré bon nombre de points de contrôle.
+	- Je ne choisi pas Beauregard non plus, une zone de traveaux me dérange et j'opte donc pour la zone d'Atalante champeaux, photos de 1987.
+	- téléchargement des styles de l'OCS GE pour les appliquer aux zones numérisées.
+	- Numérisation des surfaces de la zone (polygones) puis des routes (polylignes) en leur attribuant les styles de l'OCS GE pou les zones (vérifications, corrections, regroupement).	
+	- Numérisation de l'orthophoto de 2021 avec la même zone tampon.
+	- Travail chronophage, mais travail de numérisation terminé pour 2021 (vérification, correction et regrouppement).
 	- Stylisation avec les styles de l'OCS GE.
+	- Ajouts et calculs des champs de surface pour les zones et de longueur pour les linéaires
+	- Mises en page des rendus (photos / linéaires / occupations des sols)
+	### Évolution paysagère sur la zone Atalante Champeaux (1987-2021)
+		<p align="center">
+		  <img src="rendus/MOS_Photos_aériennes.png" width="30%" alt="Photographies">
+		  <img src="rendus/MOS_NumérisationLinéaires.png" width="30%" alt="Linéaires">
+		  <img src="rendus/MOS_NumérisationSurfaces.png" width="30%" alt="Occupation des sols">
+		</p>
+	
+- Étape 6 : Webmapping
