@@ -219,8 +219,8 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 
+data/localisation/*.gpkg
 data/
+data/évolution diachronique/Images/
 *.gpkg-shm
 *.gpkg-wal
-
-data\Ã©volution diachronique\photos
