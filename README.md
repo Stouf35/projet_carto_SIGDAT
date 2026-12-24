@@ -52,7 +52,7 @@ Celui-ci s'articule de la sorte :
 			- 2) Localisation de la Bretagne au sein de l'ouest de la France. Ses départements, ses préfectures et les préfectures alentours
 		-![Localisation de Rennes](rendus/LocalisationRennes_France_Bretagne.png)	
 			- 3) Au départ au sein de la même page, finalement sur une seconde page, la ville des Rennes : ses axes de transport principaux et ses éléments structurants
-		-![Présentation de Rennes](Présentation.png)
+		-![Présentation de Rennes](rendus/Présentation.png)
 	
 - Étape 3 : Récupération des données sur les IRIS : contours à grande échelle et population
 	- Données de population des IRIS en 2023 téléchargées sur le site de l'INSÉE
