@@ -1,0 +1,7 @@
+	Dans cet atlas, nous étudierons la ville de Rennes sous différents aspects à l'aide de plusieurs cartes. Préfecture du département d'Ille-et-Vilaine et de la région Bretagne située à l'ouest de la France. À l'est et au sud-est se trouve les Pays-de-la-Loire et sa préfecture, Nantes quand au nord-est se situe la Normandie.
+	Pôle économique de la région Bretagne, une première carte représentera les modes de déplacement possibles dans la ville autour de ses lieux structurants tels que la mairie, le parlement, ou encore ses hopitaux et ses deux universités.
+	Nous analyserons ensuite la ville par IRIS à travers sa densité de population par IRIS puis sa densité de surfaces occupées par des parcs. Suivra ensuite un jeu de plusieurs cartes qui représenteront l'évolution d'un quartier de la ville de Rennes entre 1987 et 2021.
+	
+	
+	
+	CASE WHEN "chef_lieu_de_region" = 1 THEN 15 ELSE 12 END
