@@ -50,9 +50,9 @@ Celui-ci s'articule de la sorte :
 		- Localisation de la ville de Rennes à trois échelles :
 			- 1) localisation de la Bretagne en france dans un médaillon en haut à gauche
 			- 2) Localisation de la Bretagne au sein de l'ouest de la France. Ses départements, ses préfectures et les préfectures alentours
-		-![Localisation de Rennes](rendus/Localisation de Rennes _ de la France à la Bretagne.png)	
+		-![Localisation de Rennes](rendus/LocalisationRennes_France_Bretagne.png)	
 			- 3) Au départ au sein de la même page, finalement sur une seconde page, la ville des Rennes : ses axes de transport principaux et ses éléments structurants
-		-![Présentation de Rennes](Présentation/.png)
+		-![Présentation de Rennes](Présentation.png)
 	
 - Étape 3 : Récupération des données sur les IRIS : contours à grande échelle et population
 	- Données de population des IRIS en 2023 téléchargées sur le site de l'INSÉE
