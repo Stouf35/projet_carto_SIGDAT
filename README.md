@@ -102,6 +102,6 @@ Celui-ci s'articule de la sorte :
   <img src="./rendus/MOS_NumerisationSurfaces.png" width="240" alt="Occupation des sols">
 </p>
 
-- 31/12 Harmonisation des mises en page.
+	- 31/12 Harmonisation des mises en page.
 
 - Étape 6 : Webmapping
