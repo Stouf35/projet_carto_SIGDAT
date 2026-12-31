@@ -3,16 +3,17 @@
 
 Projet cartographique dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
 Celui-ci s'articule de la sorte : 
-- présentation, localisation de la ville de rennes
-- densité de population dans les IRIS composants la ville de rennes
-- pourcentage de parcs dans chaque IRIS de la ville
-- évolution diachronique des paysages dans un quartier rennais (prairies St Martin / Champeaux / Beauregard)
+- localisationlisation et présentation de la ville de Rennes
+- densité de population dans les IRIS composants la ville de Rennes
+- pourcentage de surface de parcs dans chaque IRIS de la ville
+- évolution diachronique des paysages dans un quartier rennais (Quartier : Atalante Champeaux, à l'ouest)
 - Webmapping
 
 ## Outils
 - QGIS
-- Services en lignes flux WMS, WFS, WMTS ou tuiles XYZ, remonter le temps, données libres, OSM
-- Fond de carte : OpenStreetMap, positron
+- Services en lignes flux WMS, WFS, WMTS ou tuiles XYZ (BD_ORTHO, BD_TOPO)
+- Données libres : Rennes métropole, INSEE, remonter le temps, OSM
+- Fond de carte : positron
  
 ## Avancement
 - Étape 1 : Mise en place et architecture du projet
@@ -75,7 +76,7 @@ Celui-ci s'articule de la sorte :
 	- Jointure du champ sum calculé à la couche des IRIS
 	- Création d'un champ de densité des surfaces de parc par IRIS (en pourcentage) = 100 * surfaceDesParcs / surfaceDeLIris
 	- Mise en page de ce rendu dans une mise en page
-	-![Densité de parcs par IRIS](rendus/Densité_de_parc_parcs_IRIS.png)		
+	-![Densité de parcs par IRIS](rendus/Densité_de_parc_par_IRIS.png)		
 				
 - Étape 5 :
 	- Récupération de plusieurs photos historiques de trois zones à Rennes : Les prairies Saint-Martin, Atalante champeaux et Beauregard
@@ -87,10 +88,9 @@ Celui-ci s'articule de la sorte :
 	- Numérisation de l'orthophoto de 2021 avec la même zone tampon.
 	- Travail chronophage, mais travail de numérisation terminé pour 2021 (vérification, correction et regrouppement).
 	- Stylisation avec les styles de l'OCS GE.
-	- Ajouts et calculs des champs de surface pour les zones et de longueur pour les linéaires
-	- Mises en page des rendus (photos / linéaires / occupations des sols)
+	- Ajouts et calculs des champs de surface pour les zones et de longueur pour les linéaires.
 	- Mises en page des rendus (photos / linéaires / occupations des sols).
-
+	
 	### Évolution paysagère sur la zone Atalante Champeaux (1987-2021)
 
 <p align="center">
@@ -98,5 +98,7 @@ Celui-ci s'articule de la sorte :
   <img src="./rendus/MOS_NumerisationLineaires.png" width="240" alt="Linéaires">
   <img src="./rendus/MOS_NumerisationSurfaces.png" width="240" alt="Occupation des sols">
 </p>
+
+- 31/12 Harmonisation des mises en page.
 
 - Étape 6 : Webmapping
