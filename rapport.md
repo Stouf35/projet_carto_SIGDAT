@@ -51,17 +51,17 @@ En 1987, l’orthophotographie montre une dominante d’espace verts et ouverts 
 
 La numérisation de la zone permet de mettre en avant ce constat (cartes 5 à 8) . En 2021, des sols artificialisés ont remplacé des formations herbacées. Ces résultats apparaissent en chiffre dans le tableau 1 : les surfaces imperméabilisées (zones bâties et non bâties) sont passées de 16.8 à 42 hectares (+25.2) ce qui correspond à une augmentation d’environ 150%. Ces changements se retrouvent dans la réduction des surfaces de formations herbacées, celles-ci étant passées de 55.1 hectares à 30.5 (-24.6).
 
-Ces résultats traduisent bien une transformation profonde du territoire où l’agriculture a laissé place à un quartier urbanisé, même si, ironie des décisions, les bâtiments s’articulent aujourd’hui autour d’un bâtiment central, la chambre d’agriculture d’Ille-et-Vilaine.
+Ces résultats traduisent bien une transformation profonde du territoire où l’agriculture a laissé place à un quartier urbanisé, même si, ironie des transformations, les bâtiments s’articulent aujourd’hui autour d’un bâtiment central, la chambre d’agriculture d’Ille-et-Vilaine.
 
-| Classe OCS GE        | Surface 1987 | Surface 2021 |  | Type de voie   | Longueur 1987 | Longueur 2021 |
-|----------------------|--------------|--------------|--|----------------|---------------|---------------|
-| zones bâties         | 4.46         | 11.47        |  | Route          | 10.7          | 16.3          |
-| Zones non bâties     | 12.37        | 30.57        |  | Voie ferrée    | 0.7           | 0.7           |
-| Matériaux minéraux   | 4.37         | 4.07         |  | Piste cyclable | 0             | 1.1           |
-| Matériaux composites | 0.94         | 0.44         |  | Bande cyclable | 0             | 3.5           |
-| Surfaces d’eau       |              | 0.19         |  |                |               |               |
-| Formations herbacées | 55.15        | 30.55        |  |                |               |               |
- Tableau 1 - Chiffres de l’occupation du sol
+| Classe OCS GE        | Surface 1987 | Surface 2021 || Type de voie   | Longueur 1987 | Longueur 2021 |
+|----------------------|--------------|--------------||----------------|---------------|---------------|
+| zones bâties         | 4.46         | 11.47        || Route          | 10.7          | 16.3          |
+| Zones non bâties     | 12.37        | 30.57        || Voie ferrée    | 0.7           | 0.7           |
+| Matériaux minéraux   | 4.37         | 4.07         || Piste cyclable | 0             | 1.1           |
+| Matériaux composites | 0.94         | 0.44         || Bande cyclable | 0             | 3.5           |
+| Surfaces d’eau       |              | 0.19         ||                |               |               |
+| Formations herbacées | 55.15        | 30.55        ||                |               |               |
+ **Tableau 1 - Chiffres de l’occupation du sol**
 
 L’analyse de la numérisation des linéaires corrobore ce constat (tableau 1 et graphique 3) : la longueur totale des routes a augmenté de 5.6 km avec aussi l’apparition d’aménagements pour les vélos : 1.1 km de piste cyclables et 3.5 km de bandes cyclables sont apparus. 
 
