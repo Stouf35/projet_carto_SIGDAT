@@ -47,7 +47,7 @@ Une zone d’étude de 500m de rayon sur le secteur Atalante-Champeaux a été d
 
 En 1987, l’orthophotographie montre une dominante d’espace verts et ouverts entre la rocade et les axes routiers pénétrant dans la ville. Le bâti se concentre au nord de cet axe routier et vers l’est, en direction du centre ville. Au nord de cet axe, les terrains sont construits et occupés par des maisons individuelles ou des collectifs. Trente-quatre ans plus tard, le nord de cet axe a relativement peu évolué tandis qu’à son sud, les champs ont été morcelés et les constructions se sont multipliées avec des voies pour les desservir. Notons qu’un peu de verdure persiste entre les voies et les bâtiments.
 
-![Cartes 5 à 8 : d'occupation du sol](rendus/MOS_Modes_d'occupation_du_sol.png))
+![Cartes 5 à 8 : d'occupation du sol](rendus/MOS_Modes_d'occupation_du_sol.png)
 
 La numérisation de la zone permet de mettre en avant ce constat (cartes 5 à 8) . En 2021, des sols artificialisés ont remplacé des formations herbacées. Ces résultats apparaissent en chiffre dans le tableau 1 : les surfaces imperméabilisées (zones bâties et non bâties) sont passées de 16.8 à 42 hectares (+25.2) ce qui correspond à une augmentation d’environ 150%. Ces changements se retrouvent dans la réduction des surfaces de formations herbacées, celles-ci étant passées de 55.1 hectares à 30.5 (-24.6).
 
@@ -72,6 +72,6 @@ Cette évolution des voies de transport accompagne l’urbanisation du secteur a
 
 ![Graphique 2 - Évolution des surfaces par catégorie](rendus/Évolution_des_surfaces.png)
 
-![Graphique 3 - Longueurs d'aménagements](Longueurs_d'aménagements.png)
+![Graphique 3 - Longueurs d'aménagements](rendus/Longueurs_d'aménagements.png)
 
 Ainsi, la zone Atalante Champeaux est passée d’un paysage aéré en 1987 à un espace urbanisé en 2021, structuré par des bâtiments et des aménagements pour la circulation. Cette étude illustre aussi les enjeux en terme de mobilité et de préservation d’espaces végétalisés avec des aménagements allant dans ce sens.
