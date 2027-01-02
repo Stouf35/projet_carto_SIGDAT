@@ -1,3 +1,10 @@
+---
+title: "Rennes, organisation et analyse"
+author: "Alan Bourasseau"
+date: "Janvier 2027"
+lang: fr-FR
+---
+
 # Rennes, cœur de métropole
 
 ## Présentation de la Ville
@@ -14,7 +21,7 @@ Au sein de la ville, huit parcs relais permettent aux voitures de se garer la jo
 
 ### Choix sémiologiques
 
-Afin de localiser Rennes en France, 3 échelles sont utilisées.   
+Afin de localiser Rennes en France, 2 échelles sont utilisées.   
 - Un médaillon en haut de la carte de localisation situe la carte associée de l’ouest de la France sur l'hexagone ainsi que Rennes et Paris. L’échelle de ce médaillon n’est pas représentée, celui-ci étant petit, la France y est reconnaissable et cela surchargerait le médaillon.   
 - Afin de localiser Rennes plus précisément en Bretagne, une carte de l’ouest de la France avec des aplats de couleurs sobres met en évidence la Bretagne par rapport à la France de l’ouest, les contours administratifs des départements bretons et des régions sont apparents. Les préfectures des départements sont représentées par des symboles ponctuels permettant de les localiser et lorsqu’elles sont aussi des préfectures régionales comme Rennes et Nantes, le symbole est un peu plus gros. Rennes étant l’objet de ce dossier, son symbole est rouge quand les autres préfectures départementales bretonnes sont représentées en noir puis en niveau de gris pour les préfectures extérieures à la Bretagne.  
 - Une carte de présentation de Rennes et des moyens de s’y rendre ou de s’y déplacer suit : Train / Voiture / métro. Les aménagements cyclables surchargeraient la carte, tout comme les lignes de transport en commun, ils ne sont donc pas représentés. Ces voies de circulation sont représentées par des linéaires et les établissements importants de la ville par des symboles ponctuels (santé, administratif, législatif, éducatif, transport).

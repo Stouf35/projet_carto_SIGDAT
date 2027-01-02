@@ -1,8 +1,7 @@
 # projet_carto_SIGDAT
-*En cours*
 
 - [Rapport complet](rapport.md)
-
+- Un webmapping a été réalisé sur ce projet, il est consultable à l'adresse : https://stouf35.github.io/webmapping_rennes/
 
 Projet cartographique dans le cadre de la licence professionnelle Cartographie, Topographie et SIG à l'université de Caen.
 Celui-ci s'articule de la sorte : 
@@ -105,3 +104,11 @@ Celui-ci s'articule de la sorte :
 	- 31/12 Harmonisation des mises en page.
 
 - Étape 6 : Webmapping
+	- Téléchargement de l'extension QGIS2WEB
+	- Copie du projet pour en faire un moins "lourd"
+	- Organisation / Hierarchisation des couches (modifications de symbologies (pas de motif), paramétrages des symboles svg...)
+	- Paramétrag du webmapping avec les visibilitésd initiales et les popups
+	- Export du webmapping et commit de celui-ci sur mon github puis en faire une page :
+	https://stouf35.github.io/webmapping_rennes/
+	
+	
