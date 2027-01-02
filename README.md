@@ -19,31 +19,32 @@ Celui-ci s'articule de la sorte :
  
 ## Avancement
 - Étape 1 : Mise en place et architecture du projet
-	/data
-		/densité
-			IRIS.xlsx
-			IRIS_Rennes_population.gpkg
-		/évolution diachronique
-  			/images
-		/localisation
-			communes_FR.gpkg
-			département_FR.gpkg
-			region_FR.gpkg
-		/parcs
-			Rennes_Parcs.gpkg
-		/webmapping
-		données.xlsx
-	/rendus
-		/pdf
-			Densité par IRIS.pdf
-			01_Localisation.qpt
-			02_densité.qpt
-  			03_parcs.qpt
-			Charte graphique.txt
-	/QGIS
-		rennes.qgz
-	/sources
-		sources.md
+'''text
+/data
+├── densité
+│   ├── IRIS.xlsx
+│   └── IRIS_Rennes_population.gpkg
+├── évolution diachronique
+│   └── images/
+├── localisation
+│   ├── communes_FR.gpkg
+│   ├── département_FR.gpkg
+│   └── region_FR.gpkg
+├── parcs
+│   └── Rennes_Parcs.gpkg
+├── webmapping/
+├── données.xlsx
+├── rendus
+│   ├── pdf
+│   │   ├── Densité par IRIS.pdf
+│   │   ├── 01_Localisation.qpt
+│   │   ├── 02_densité.qpt
+│   │   ├── 03_parcs.qpt
+│   │   └── Charte graphique.txt
+│   └── QGIS
+│       └── rennes.qgz
+└── sources
+    └── sources.md
 	
 - Étape 2 : Localisation de Rennes : de la France à la Bretagne
 	- Mise en place d'un fond de carte ESRI gris
@@ -55,21 +56,22 @@ Celui-ci s'articule de la sorte :
 			- 2) Localisation de la Bretagne au sein de l'ouest de la France. Ses départements, ses préfectures et les préfectures alentours
 		-![Localisation de Rennes](rendus/LocalisationRennes_France_Bretagne.png)	
 			- 3) Au départ au sein de la même page, finalement sur une seconde page, la ville des Rennes : ses axes de transport principaux et ses éléments structurants
-		-![Présentation de Rennes](rendus/Présentation.png)
+		-![Présentation de Rennes](rendus/Présentation_de_Rennes.png)
 	
-- Étape 3 : Récupération des données sur les IRIS : contours à grande échelle et population
+- Étape 3 : Densité de population par IRIS
+	- Récupération des données sur les IRIS : contours à grande échelle et population
 	- Données de population des IRIS en 2023 téléchargées sur le site de l'INSÉE
-	- Contours des IRIS récupérés sur cartes.gouv
-	- Incorporation des deux données dans QGIS
+	- Contours des IRIS récupérés sur la BD TOPO
+	- Importation des deux données dans QGIS
 	- Vérifications que les code_géographiques (INSÉE) correspondent aux code_iris (contours)
 	- Éxécution de la jointure dans QGIS selon ces champs
-	- Création d'un champ superficie en attribuant pour valeurs : $area / 1000000 (aire en km²)
+	- Création d'un champ superficie en attribuant pour valeur : $area / 1000000 (aire en km²)
 	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, et pouvoir récupérer la population pour chaque IRIS puis calculer la densité = population / superficie
-	- Affichage de cette statistique via une carte coroplèthe
-	- Stilisation de cette affichage : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour définir l'étendue des classes.
+	- Affichage de cette statistique avec une carte coroplèthe
+	- Stilisation de cette affichage : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour apprécier les faibles valeurs et offre des seuils clairs.
 	-![Densité de population par IRIS](rendus/Densité_de_population_par_IRIS.png)
 	
-- Étape 4 : 
+- Étape 4 : Densité de surface de parc par IRIS
 	- Récupération de la couches des IRIS à grande échelle
 	- Filtrage de ceux se situant sur le territoire rennais (code INSÉE = 35238)
 	- Téléchargement via OSM des parcs de la ville de Rennes : leisure = park
@@ -80,7 +82,7 @@ Celui-ci s'articule de la sorte :
 	- Mise en page de ce rendu dans une mise en page
 	-![Densité de parcs par IRIS](rendus/Densité_de_parc_par_IRIS.png)		
 				
-- Étape 5 :
+- Étape 5 : Évolution diahronique d'un quartier de la ville de Rennes
 	- Récupération de plusieurs photos historiques de trois zones à Rennes : Les prairies Saint-Martin, Atalante champeaux et Beauregard
 	- Ma préférence va sur les prairies Saint Martin avec la renaturation de ces prairies mais aussi de l'artificialisation des sols.
 	- Les photos de 1982 sont nettes et définies, mais il faut en assembler 3 pour obtenir une zone assez grande. Les assemblages ne me conviennent pas et je jette l'éponge malgré bon nombre de points de contrôle.
@@ -90,7 +92,7 @@ Celui-ci s'articule de la sorte :
 	- Numérisation de l'orthophoto de 2021 avec la même zone tampon.
 	- Travail chronophage, mais travail de numérisation terminé pour 2021 (vérification, correction et regrouppement).
 	- Stylisation avec les styles de l'OCS GE.
-	- Ajouts et calculs des champs de surface pour les zones et de longueur pour les linéaires.
+	- Ajouts et calculs d'un champs de surface pour les zones et un champ de longueur pour les linéaires.
 	- Mises en page des rendus (photos / linéaires / occupations des sols).
 	
 	### Évolution paysagère sur la zone Atalante Champeaux (1987-2021)
@@ -106,9 +108,10 @@ Celui-ci s'articule de la sorte :
 - Étape 6 : Webmapping
 	- Téléchargement de l'extension QGIS2WEB
 	- Copie du projet pour en faire un moins "lourd"
-	- Organisation / Hierarchisation des couches (modifications de symbologies (pas de motif), paramétrages des symboles svg...)
-	- Paramétrag du webmapping avec les visibilitésd initiales et les popups
-	- Export du webmapping et commit de celui-ci sur mon github puis en faire une page :
+	- Travaille des couches de bus sur trois niveaux pour que ce ne soit pas trop lourd (ouest / première couronne / ville) et des pistes/bandes cyclables pour les ajouter au webmapping
+	- Organisation / Hierarchisation des couches (modifications de symbologies (pas de motif), paramétrage des symboles svg...)
+	- Paramétrage du webmapping dans qgis2web avec les visibilités initiales et les popups
+	- Export du webmapping et commit de celui-ci sur mon github pour en faire une page :
 	https://stouf35.github.io/webmapping_rennes/
 	
 	
