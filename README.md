@@ -17,36 +17,68 @@ Celui-ci s'articule de la sorte :
 - Données libres : Rennes métropole, INSEE, remonter le temps, OSM
 - Fond de carte : positron
  
-## Avancement
-- Étape 1 : Mise en place et architecture du projet
+## Architecture
 
 ```text
-/data
-├── densité
-│   ├── IRIS.xlsx
-│   └── IRIS_Rennes_population.gpkg
-├── évolution diachronique
-│   └── images/
-├── localisation
-│   ├── communes_FR.gpkg
-│   ├── département_FR.gpkg
-│   └── region_FR.gpkg
-├── parcs
-│   └── Rennes_Parcs.gpkg
-├── webmapping/
-├── données.xlsx
+├── data
+|	├── densité
+|	│   ├── couche_commune.gpkg
+|	│   ├── IRIS.xlsx
+|	│   └── IRIS_Rennes_population.gpkg
+|	├── évolution diachronique
+|	│   ├── Linéaires/
+|	│   ├── photo/
+|	│   ├── Surfaces/
+|	│	└── ...
+|	├── localisation
+|	│   ├── AménagementsCyclables/
+|	│   ├── RéseauSNCF
+|	│   ├── RéseauSTAR
+|	│	└── ...
+|	└── parcs
+|	    └── ...
+├── QGIS
+│   └── rennes.qgz
 ├── rendus
-│   ├── pdf
-│   │   ├── Densité par IRIS.pdf
-│   │   ├── 01_Localisation.qpt
-│   │   ├── 02_densité.qpt
-│   │   ├── 03_parcs.qpt
-│   │   └── Charte graphique.txt
-│   └── QGIS
-│       └── rennes.qgz
-└── sources
-    └── sources.md
+│   ├── Densité_de_population_par_IRIS.png
+│   ├── Présentation_de_Rennes.png
+│   ├── Densité_de_parc_par_IRIS.png
+│   ├── Évolution_des_surfaces
+│   ├── Répartition_de_l'occupation_du_sol.png
+│   ├── Longueurs_d'aménagements.png
+│   ├── LocalisationRennes_France_Bretagne.png
+│   ├── MOS_Modes_d'occupation_du_sol.png
+│   ├── MOS_Photographies.png
+│   ├── Stats_pop.png
+│   ├── Histogramme_Dpop.png
+│   ├── Histogramme_DsurfaceParc.png
+│   ├── MOS_NumerisationLineaires.png
+│   ├── MOS_NumérisationSurfaces.png
+│   ├── graphs.ods
+│   ├── Charte graphique.txt
+│   ├── Graphiques.odg
+│   └── pdf
+│       ├── Densité_parcs.pdf
+│       ├── Densité_pop.pdf
+│       ├── Graphiques.pdf
+│       ├── Localisation_de_Rennes-De_la_France_à_la_Bretagne.pdf
+│       ├── MOS.pdf
+│       ├── MOS_NumérisationLinéaires.pdf
+│       ├── MOS_NumérisationSurfaces.pdf
+│       ├── MOS_Orthophotographies.pdf
+│       └── Présentation_de_Rennes.pdf
+├── sources
+│   └── sources.md
+├── .gitignore 
+├── License
+├── rapport.md
+├── rapport.pdf
+├── README.pdf
+└── UE_SIG_CARTO-Devoir_Maison.pdf
 ```
+
+## Avancement
+- Étape 1 : Mise en place et architecture du projet
 	
 - Étape 2 : Localisation de Rennes : de la France à la Bretagne
 	- Mise en place d'un fond de carte ESRI gris
@@ -71,7 +103,7 @@ Celui-ci s'articule de la sorte :
 	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, et pouvoir récupérer la population pour chaque IRIS puis calculer la densité = population / superficie
 	- Affichage de cette statistique avec une carte coroplèthe
 	- Stilisation de cette affichage : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour apprécier les faibles valeurs et offre des seuils clairs.
-	-![Densité de population par IRIS](rendus/Densité_par_IRIS.png)
+	-![Densité de population par IRIS](rendus/Densité_de_population_par_IRIS.png)
 	
 - Étape 4 : Densité de surface de parc par IRIS
 	- Récupération de la couches des IRIS à grande échelle
