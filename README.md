@@ -19,7 +19,8 @@ Celui-ci s'articule de la sorte :
  
 ## Avancement
 - Étape 1 : Mise en place et architecture du projet
-'''text
+
+```text
 /data
 ├── densité
 │   ├── IRIS.xlsx
@@ -45,6 +46,7 @@ Celui-ci s'articule de la sorte :
 │       └── rennes.qgz
 └── sources
     └── sources.md
+```
 	
 - Étape 2 : Localisation de Rennes : de la France à la Bretagne
 	- Mise en place d'un fond de carte ESRI gris
@@ -69,7 +71,7 @@ Celui-ci s'articule de la sorte :
 	- (Merci l'IA :) Récupération du champ créé par jointure impossible (population d'un iris) donc nouvelle jointure avec l'outil "Joindre les attributs par valeur de champ" de manière à créer une nouvelle couche géopackage, et pouvoir récupérer la population pour chaque IRIS puis calculer la densité = population / superficie
 	- Affichage de cette statistique avec une carte coroplèthe
 	- Stilisation de cette affichage : nombre de classe : 5, du blanc au rouge, l'échelle logarithmique semble la plus pertinente pour apprécier les faibles valeurs et offre des seuils clairs.
-	-![Densité de population par IRIS](rendus/Densité_de_population_par_IRIS.png)
+	-![Densité de population par IRIS](rendus/Densité_par_IRIS.png)
 	
 - Étape 4 : Densité de surface de parc par IRIS
 	- Récupération de la couches des IRIS à grande échelle
